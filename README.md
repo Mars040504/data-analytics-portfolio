@@ -22,8 +22,6 @@
 ## Проекты
 
 ### 🧪 Анализ A/B-тестирования нового алгоритма рекомендаций
-Описание...
-**Стек:** Python, Pandas, Statsmodels, Matplotlib
 
 🔗 **Ссылка:** [recommendation-system-ab-test](https://github.com/Mars040504/recommendation-system-ab-test)
 
