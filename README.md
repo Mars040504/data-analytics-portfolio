@@ -21,6 +21,12 @@
 
 ## Проекты
 
+### 📊 Бизнес-показатели Яндекс Афиши
+
+🔗 **Ссылка:** [yandex-afisha-dashboard](https://github.com/Mars040504/yandex-afisha-dashboard)
+
+---
+
 ### 🧪 Анализ A/B-тестирования нового алгоритма рекомендаций
 
 🔗 **Ссылка:** [recommendation-system-ab-test](https://github.com/Mars040504/recommendation-system-ab-test)
@@ -42,9 +48,3 @@
 ### 📊 Дашборд рынка Саранска
 
 🔗 **Ссылка:** [saransk-business-dashboard](https://github.com/Mars040504/saransk-business-dashboard)
-
----
-
-### 🎵 Дашборд Яндекс Афиши
-
-🔗 **Ссылка:** [yandex-afisha-dashboard](https://github.com/Mars040504/yandex-afisha-dashboard)
